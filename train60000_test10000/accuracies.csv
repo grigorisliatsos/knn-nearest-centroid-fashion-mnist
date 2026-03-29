@@ -1,0 +1,13 @@
+Model,k,Metric,Accuracy,Time_seconds
+kNN,1,euclidean,0.8497,64.52
+kNN,1,manhattan,0.8526,2316.07
+kNN,1,cosine,0.8576,70.84
+kNN,3,euclidean,0.8556,44.65
+kNN,3,manhattan,0.8592,2375.92
+kNN,3,cosine,0.8584,64.41
+kNN,5,euclidean,0.8567,64.25
+kNN,5,manhattan,0.8616,2368.88
+kNN,5,cosine,0.8589,65.38
+NearestCentroid,-,euclidean,0.6768,0.08
+NearestCentroid,-,manhattan,0.6124,0.11
+NearestCentroid,-,cosine,0.6652,0.02
